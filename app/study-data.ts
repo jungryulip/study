@@ -13,6 +13,23 @@ export type DailyPost = {
 // folder에는 GitHub 저장소 안의 날짜별 폴더 경로를 입력합니다.
 export const posts: DailyPost[] = [
   {
+    date: "2026-11-30",
+    day: "DAY 104",
+    title: "AI 상담 자연어 전환, HTML 메일 양식, 관리자 화면 정리와 main 병합",
+    summary:
+      "AI 고객상담을 키워드 규칙에서 AI 판단으로 바꾸고, 안내 페이지는 허용 목록에서만 고르게 했다. 매물 질문은 목록 선택지에 있는 값만 필터 주소에 붙이고, 관리자 문의 답변에는 개인정보를 가린 AI 초안을 붙였다. 마케팅 메일에 재발송 기한과 사이트 디자인에 맞춘 HTML 양식을 넣고 Mailpit으로 실패와 재발송을 확인했으며, 실제 Oracle·Redis 테스트를 추가했다. 관리자 필터·행 클릭·오류 표시를 통일하고 화면별 나눠 불러오기와 글꼴 부분 집합으로 첫 화면을 가볍게 한 뒤 main에 병합했다.",
+    learned: [
+      "허용 목록으로 AI가 고르는 안내 페이지 제한",
+      "AI가 뽑은 필터 값을 실제 선택지로 다시 거르기",
+      "사람이 저장해야 나가는 AI 답변 초안",
+      "재발송 기한과 공통 HTML 메일 틀, Mailpit 검증",
+      "라우트 lazy 로딩과 글꼴 부분 집합으로 첫 화면 줄이기",
+    ],
+    tags: ["Final Project", "Spring AI", "Mail"],
+    folder: "Java/20261130",
+    readTime: 9,
+  },
+  {
     date: "2026-11-28",
     day: "DAY 103",
     title: "서류 PDF로 청약 프로필 채우기와 메일 발송 복구",
