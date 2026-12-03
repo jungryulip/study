@@ -11,12 +11,12 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 | 분야 | 기록 수 | 바로가기 |
 | --- | ---: | --- |
 | Oracle SQL·DB 모델링 | 12일 | [SQL·DB 모델링 기록](./Oracle_SQL/) |
-| Java·Spring Boot·Linux | 49일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
+| Java·Spring Boot·Linux | 50일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
 | HTML·CSS·JavaScript·React | 12일 | [웹 학습 기록](./HTML/) |
 | Python | 10일 | [Python 학습 기록](./Python/) |
 | 팀·개인 프로젝트 | 21일 | [프로젝트 기록](./Project/) |
 | 개발자 진로·취업 | 2일 | [진로·취업 준비 기록](./Career/) |
-| **전체** | **106일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
+| **전체** | **107일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
 
 ## 전체 학습 일지
 
@@ -25,6 +25,7 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 
 | 일차 | 날짜 | 분야 | 배운 내용 | 기록 |
 | --- | --- | --- | --- | --- |
+| DAY 107 | 2026-12-03 | 최종 프로젝트·반응형 | 모바일 390·태블릿 834 공통 기준, 사용자·관리자 화면 반응형, 공공임대 예상 자격 | [기록 보기](./Java/20261203/) |
 | DAY 106 | 2026-12-02 | 최종 프로젝트·예상 자격·검수 | 공고문 조건으로 예상 자격 판정, 검수 마감·반려 흐름 정리, 처리 이력 확장과 알림 설정 기본값 | [기록 보기](./Java/20261202/) |
 | DAY 105 | 2026-12-01 | 최종 프로젝트·검토 자동화·배치 | 청약 조건 자동 승인과 조건 확인중 필터, 수집 오류 사유 안내, 공고문 파일 복구와 감정평가서 재처리 | [기록 보기](./Java/20261201/) |
 | DAY 104 | 2026-11-30 | 최종 프로젝트·AI 상담·메일·관리자 | AI 상담 자연어 전환과 문의 답변 초안, HTML 메일·재발송 기한, 관리자 화면 정리와 main 병합 | [기록 보기](./Java/20261130/) |
