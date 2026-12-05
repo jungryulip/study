@@ -11,12 +11,12 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 | 분야 | 기록 수 | 바로가기 |
 | --- | ---: | --- |
 | Oracle SQL·DB 모델링 | 12일 | [SQL·DB 모델링 기록](./Oracle_SQL/) |
-| Java·Spring Boot·Linux | 51일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
+| Java·Spring Boot·Linux | 52일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
 | HTML·CSS·JavaScript·React | 12일 | [웹 학습 기록](./HTML/) |
 | Python | 10일 | [Python 학습 기록](./Python/) |
 | 팀·개인 프로젝트 | 21일 | [프로젝트 기록](./Project/) |
 | 개발자 진로·취업 | 2일 | [진로·취업 준비 기록](./Career/) |
-| **전체** | **108일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
+| **전체** | **109일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
 
 ## 전체 학습 일지
 
@@ -25,6 +25,7 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 
 | 일차 | 날짜 | 분야 | 배운 내용 | 기록 |
 | --- | --- | --- | --- | --- |
+| DAY 109 | 2026-12-05 | 최종 프로젝트·태블릿·문서 | 태블릿·모바일 반응형 마무리, 화면설계서 재캡처와 상태 화면 하위 페이지, 문서 수정본 | [기록 보기](./Java/20261205/) |
 | DAY 108 | 2026-12-04 | 최종 프로젝트·모바일·공통 컴포넌트 | 모바일 화면 다듬기, 지도 핀·검색창·필터 통일, AI 상담 응답 개선과 접근 권한 정리 | [기록 보기](./Java/20261204/) |
 | DAY 107 | 2026-12-03 | 최종 프로젝트·반응형 | 모바일 390·태블릿 834 공통 기준, 사용자·관리자 화면 반응형, 공공임대 예상 자격 | [기록 보기](./Java/20261203/) |
 | DAY 106 | 2026-12-02 | 최종 프로젝트·예상 자격·검수 | 공고문 조건으로 예상 자격 판정, 검수 마감·반려 흐름 정리, 처리 이력 확장과 알림 설정 기본값 | [기록 보기](./Java/20261202/) |
