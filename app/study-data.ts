@@ -13,6 +13,23 @@ export type DailyPost = {
 // folder에는 GitHub 저장소 안의 날짜별 폴더 경로를 입력합니다.
 export const posts: DailyPost[] = [
   {
+    date: "2026-12-07",
+    day: "DAY 110",
+    title: "운영 HTTPS Mixed Content 수정과 산출물 문서 최신화",
+    summary:
+      "운영 사이트(HTTPS)에서 3D 주변 환경 팝업이 불러오는 중에서 멈추던 문제는 브이월드 3D SDK가 http로 내려와 Mixed Content로 차단된 것이었다. HTTPS 접속이면 origin 전체를 넘겨 SDK도 https로 받도록 고치고 로컬 http 동작은 그대로 두었다. 이어서 main 547745c와 12/6·12/7 운영 점검 결과를 기준으로 기획서·요구사항정의서·시퀀스 흐름·화면설계서·API 명세서·테이블 정의서를 최신화했다. 거리뷰를 길찾기로 바꾸고, 운영 결과(권한 23/23, 동시 500명 P95 252ms, AI 검색 37/37)와 목표 미달인 배점표 27/35를 그대로 기록했다.",
+    learned: [
+      "HTTPS 페이지의 http 리소스 차단(Mixed Content)",
+      "외부 SDK에 넘기는 domain 값과 프로토콜",
+      "운영 환경에서만 생기는 문제 확인",
+      "기준 커밋과 운영 결과로 문서 최신화",
+      "목표 미달 결과도 그대로 기록하기",
+    ],
+    tags: ["Final Project", "HTTPS", "Docs"],
+    folder: "Java/20261207",
+    readTime: 6,
+  },
+  {
     date: "2026-12-05",
     day: "DAY 109",
     title: "태블릿·모바일 화면 마무리와 화면설계서·문서 보완",
