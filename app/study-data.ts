@@ -13,6 +13,22 @@ export type DailyPost = {
 // folder에는 GitHub 저장소 안의 날짜별 폴더 경로를 입력합니다.
 export const posts: DailyPost[] = [
   {
+    date: "2026-12-08",
+    day: "DAY 111",
+    title: "SpaceLink 홍보 영상(v7) 제작",
+    summary:
+      "발표 때 보여 줄 SpaceLink 홍보 영상을 After Effects로 v7까지 다듬었다. 문제 제기 → 해결 → 주요 기능(매물지도·AI 검색·매물 상세) → 마무리 순서로 약 87초를 구성하고, 문제 제기는 빠른 글자 전환과 물음표 유리 효과·글씨 써지기 효과로 바꿨다. 브랜드 색(#245E9B 계열)과 유리 질감 자막·패널로 통일하고, 공매 물건과 추천순 검색 결과를 강조했다. 내레이션을 문구에 맞춰 싱크하고 배경 음악을 넣었으며, 소리 최종 확인과 mp4 내보내기가 남았다.",
+    learned: [
+      "문제 제기→해결 흐름의 홍보 영상 구성",
+      "브랜드 색·질감으로 영상과 서비스 통일",
+      "녹화 화면을 실제 속도로 보여 주기",
+      "내레이션과 화면 문구 싱크 맞추기",
+    ],
+    tags: ["Final Project", "After Effects", "Video"],
+    folder: "Java/20261208",
+    readTime: 4,
+  },
+  {
     date: "2026-12-07",
     day: "DAY 110",
     title: "운영 HTTPS Mixed Content 수정과 산출물 문서 최신화",
