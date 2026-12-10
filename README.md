@@ -11,12 +11,12 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 | 분야 | 기록 수 | 바로가기 |
 | --- | ---: | --- |
 | Oracle SQL·DB 모델링 | 12일 | [SQL·DB 모델링 기록](./Oracle_SQL/) |
-| Java·Spring Boot·Linux | 55일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
+| Java·Spring Boot·Linux | 56일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
 | HTML·CSS·JavaScript·React | 12일 | [웹 학습 기록](./HTML/) |
 | Python | 10일 | [Python 학습 기록](./Python/) |
 | 팀·개인 프로젝트 | 21일 | [프로젝트 기록](./Project/) |
 | 개발자 진로·취업 | 2일 | [진로·취업 준비 기록](./Career/) |
-| **전체** | **112일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
+| **전체** | **113일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
 
 ## 전체 학습 일지
 
@@ -25,6 +25,7 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 
 | 일차 | 날짜 | 분야 | 배운 내용 | 기록 |
 | --- | --- | --- | --- | --- |
+| DAY 113 | 2026-12-10 | 최종 프로젝트·발표 마무리 | 발표 PPT 마무리, 홍보영상·사용자별 시연영상 반영과 발표 흐름 확인 | [기록 보기](./Java/20261210/) |
 | DAY 112 | 2026-12-09 | 최종 프로젝트·발표 준비 | 포트폴리오·발표 PPT 95장 작성, 홍보영상·사용자별 시연영상 완성 | [기록 보기](./Java/20261209/) |
 | DAY 111 | 2026-12-08 | 최종 프로젝트·홍보 영상 | 문제 제기부터 마무리까지 87초 홍보 영상 v7, 브랜드 색·유리 질감, 내레이션 싱크 | [기록 보기](./Java/20261208/) |
 | DAY 110 | 2026-12-07 | 최종 프로젝트·운영 수정·산출물 | HTTPS Mixed Content로 멈춘 3D 팝업 수정, 운영 점검 결과로 산출물 문서 최신화 | [기록 보기](./Java/20261207/) |
