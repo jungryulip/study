@@ -13,6 +13,22 @@ export type DailyPost = {
 // folder에는 GitHub 저장소 안의 날짜별 폴더 경로를 입력합니다.
 export const posts: DailyPost[] = [
   {
+    date: "2026-12-12",
+    day: "DAY 115",
+    title: "포트폴리오 README 작성과 시연 영상 연결",
+    summary:
+      "SpaceLink 저장소 README를 포트폴리오로 보여 줄 수 있게 새로 썼다. 프로젝트 내용·주요 기능·기술 스택과 선택 이유·서비스 구조(아키텍처, 데이터 저장 흐름, 핵심 설계, ERD)·사용 화면·개발 기간·개발자 소개·향후 계획을 담고, 배너와 화면 GIF, 다이어그램 4개, 기술 배지 42개를 넣었다. 코드와 측정 기록을 대조해 틀린 내용을 고치고 링크·이미지를 점검했으며, README 썸네일과 버튼에서 유튜브 시연 영상 3개로 바로 이동하도록 연결해 develop에 반영했다.",
+    learned: [
+      "처음 보는 사람 기준의 README 순서 잡기",
+      "기술 스택과 선택 이유 함께 적기",
+      "README 내용을 코드·측정 기록과 대조",
+      "링크·이미지 깨짐 점검",
+    ],
+    tags: ["Final Project", "README", "Docs"],
+    folder: "Java/20261212",
+    readTime: 3,
+  },
+  {
     date: "2026-12-11",
     day: "DAY 114",
     title: "시연 영상 보완과 최종 편집",
