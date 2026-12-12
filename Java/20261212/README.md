@@ -27,6 +27,24 @@
 - 기술 배지 42개
 - 구역 제목마다 같은 모양의 아이콘 · 장식 선을 붙여 한 문서로 읽히게 했다.
 
+### README에 넣은 다이어그램
+
+**전체 아키텍처** — 브라우저 → Nginx(HTTPS) → Spring Boot API 서버(Spring Security · 서비스 · 예약 작업) →
+Oracle · Redis, 그리고 수집 서버(Spring Batch) · AI 서버(Spring AI) · OCR 서버와 외부 API의 관계를 한 장에 담았다.
+
+![SpaceLink 전체 아키텍처](./images/architecture.png)
+
+**요청 흐름** — AI 검색은 AI 서버가 조건을 뽑고 질문 원문으로 보정한 뒤, Redis에 결과가 있으면 그대로 쓰고
+없으면 Oracle에서 조회(0건이면 조건을 넓힘)해 Redis에 저장한다. 지도 이동은 화면 범위 안의 핀만 조회하고,
+매물 상세는 Redis에 없을 때만 Oracle을 조회한다.
+
+![AI 검색 · 지도 · 매물 상세 요청 흐름](./images/request-flow.png)
+
+**매일 수집 흐름** — 매일 04:00 배치 서버가 공고 · 실거래 · 공매 · 시설 · 상권을 수집하고, 공고문 PDF에서
+OCR · AI로 조건과 공급을 추출한 뒤 환경 · 가격 점수(`PLACE_ENV`)까지 계산한다.
+
+![매일 04:00 배치 수집 흐름](./images/batch-flow.png)
+
 ### 검증
 
 - 코드와 측정 기록을 대조해 틀린 내용을 고쳤다.
