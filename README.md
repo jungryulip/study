@@ -14,9 +14,9 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 | Java·Spring Boot·Linux | 59일 | [Java·Spring Boot·Linux 학습 기록](./Java/) |
 | HTML·CSS·JavaScript·React | 12일 | [웹 학습 기록](./HTML/) |
 | Python | 10일 | [Python 학습 기록](./Python/) |
-| 팀·개인 프로젝트 | 22일 | [프로젝트 기록](./Project/) |
+| 팀·개인 프로젝트 | 23일 | [프로젝트 기록](./Project/) |
 | 개발자 진로·취업 | 2일 | [진로·취업 준비 기록](./Career/) |
-| **전체** | **117일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
+| **전체** | **118일** | [GitHub Pages에서 검색하기](https://jungryulip.github.io/study/) |
 
 ## 전체 학습 일지
 
@@ -25,6 +25,7 @@ Oracle SQL부터 Java, 웹 프론트엔드, Spring Boot, Python, 미니프로젝
 
 | 일차 | 날짜 | 분야 | 배운 내용 | 기록 |
 | --- | --- | --- | --- | --- |
+| DAY 118 | 2026-12-16 | Project·최종 발표·개인 프로젝트 | SpaceLink 최종 발표, 개인 프로젝트 4개 정리와 피그마 화면 설계 | [기록 보기](./Project/20261216/) |
 | DAY 117 | 2026-12-15 | Project·배포·보안·발표 대본 | 개인 프로젝트 MySQL·Docker 배포 준비와 회원 정보 암호화·계정 기능, 화면 설계, 발표 대본 다듬기 | [기록 보기](./Project/20261215/) |
 | DAY 116 | 2026-12-14 | 최종 프로젝트·CI·발표 대본 | 타이밍에 따라 깨지던 프런트 테스트와 실제 버그 수정, 발표 대본 검증과 축약 | [기록 보기](./Java/20261214/) |
 | DAY 115 | 2026-12-12 | 최종 프로젝트·README | 포트폴리오 README 작성과 검증, 시연 영상 연결 | [기록 보기](./Java/20261212/) |
